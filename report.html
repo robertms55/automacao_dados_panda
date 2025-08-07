@@ -1,0 +1,770 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8"/>
+    <title id="head-title">report.html</title>
+      <link href="assets\style.css" rel="stylesheet" type="text/css"/>
+  </head>
+  <body>
+    <h1 id="title">report.html</h1>
+    <p>Report generated on 04-Aug-2025 at 20:52:54 by <a href="https://pypi.python.org/pypi/pytest-html">pytest-html</a>
+        v4.1.1</p>
+    <div id="environment-header">
+      <h2>Environment</h2>
+    </div>
+    <table id="environment"></table>
+    <!-- TEMPLATES -->
+      <template id="template_environment_row">
+      <tr>
+        <td></td>
+        <td></td>
+      </tr>
+    </template>
+    <template id="template_results-table__body--empty">
+      <tbody class="results-table-row">
+        <tr id="not-found-message">
+          <td colspan="4">No results found. Check the filters.</th>
+        </tr>
+    </template>
+    <template id="template_results-table__tbody">
+      <tbody class="results-table-row">
+        <tr class="collapsible">
+        </tr>
+        <tr class="extras-row">
+          <td class="extra" colspan="4">
+            <div class="extraHTML"></div>
+            <div class="media">
+              <div class="media-container">
+                  <div class="media-container__nav--left"><</div>
+                  <div class="media-container__viewport">
+                    <img src="" />
+                    <video controls>
+                      <source src="" type="video/mp4">
+                    </video>
+                  </div>
+                  <div class="media-container__nav--right">></div>
+                </div>
+                <div class="media__name"></div>
+                <div class="media__counter"></div>
+            </div>
+            <div class="logwrapper">
+              <div class="logexpander"></div>
+              <div class="log"></div>
+            </div>
+          </td>
+        </tr>
+      </tbody>
+    </template>
+    <!-- END TEMPLATES -->
+    <div class="summary">
+      <div class="summary__data">
+        <h2>Summary</h2>
+        <div class="additional-summary prefix">
+        </div>
+        <p class="run-count">8 tests took 106 ms.</p>
+        <p class="filter">(Un)check the boxes to filter the results.</p>
+        <div class="summary__reload">
+          <div class="summary__reload__button hidden" onclick="location.reload()">
+            <div>There are still tests running. <br />Reload this page to get the latest results!</div>
+          </div>
+        </div>
+        <div class="summary__spacer"></div>
+        <div class="controls">
+          <div class="filters">
+            <input checked="true" class="filter" name="filter_checkbox" type="checkbox" data-test-result="failed" />
+            <span class="failed">6 Failed,</span>
+            <input checked="true" class="filter" name="filter_checkbox" type="checkbox" data-test-result="passed" />
+            <span class="passed">2 Passed,</span>
+            <input checked="true" class="filter" name="filter_checkbox" type="checkbox" data-test-result="skipped" disabled/>
+            <span class="skipped">0 Skipped,</span>
+            <input checked="true" class="filter" name="filter_checkbox" type="checkbox" data-test-result="xfailed" disabled/>
+            <span class="xfailed">0 Expected failures,</span>
+            <input checked="true" class="filter" name="filter_checkbox" type="checkbox" data-test-result="xpassed" disabled/>
+            <span class="xpassed">0 Unexpected passes,</span>
+            <input checked="true" class="filter" name="filter_checkbox" type="checkbox" data-test-result="error" disabled/>
+            <span class="error">0 Errors,</span>
+            <input checked="true" class="filter" name="filter_checkbox" type="checkbox" data-test-result="rerun" disabled/>
+            <span class="rerun">0 Reruns</span>
+          </div>
+          <div class="collapse">
+            <button id="show_all_details">Show all details</button>&nbsp;/&nbsp;<button id="hide_all_details">Hide all details</button>
+          </div>
+        </div>
+      </div>
+      <div class="additional-summary summary">
+      </div>
+      <div class="additional-summary postfix">
+      </div>
+    </div>
+    <table id="results-table">
+      <thead id="results-table-head">
+        <tr>
+          <th class="sortable" data-column-type="result">Result</th>
+          <th class="sortable" data-column-type="testId">Test</th>
+          <th class="sortable" data-column-type="duration">Duration</th>
+          <th>Links</th>
+        </tr>
+      </thead>
+    </table>
+  </body>
+  <footer>
+    <div id="data-container" data-jsonblob="{&#34;environment&#34;: {&#34;Python&#34;: &#34;3.11.9&#34;, &#34;Platform&#34;: &#34;Windows-10-10.0.19045-SP0&#34;, &#34;Packages&#34;: {&#34;pytest&#34;: &#34;8.2.1&#34;, &#34;pluggy&#34;: &#34;1.6.0&#34;}, &#34;Plugins&#34;: {&#34;html&#34;: &#34;4.1.1&#34;, &#34;metadata&#34;: &#34;3.1.1&#34;}, &#34;JAVA_HOME&#34;: &#34;C:\\Program Files\\Java\\jdk-18.0.2.1&#34;}, &#34;tests&#34;: {&#34;tests/test_pipeline.py::test_schema_colunas&#34;: [{&#34;extras&#34;: [], &#34;result&#34;: &#34;Passed&#34;, &#34;testId&#34;: &#34;tests/test_pipeline.py::test_schema_colunas&#34;, &#34;duration&#34;: &#34;20 ms&#34;, &#34;resultsTableRow&#34;: [&#34;&lt;td class=\&#34;col-result\&#34;&gt;Passed&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-testId\&#34;&gt;tests/test_pipeline.py::test_schema_colunas&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-duration\&#34;&gt;20 ms&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-links\&#34;&gt;&lt;/td&gt;&#34;], &#34;log&#34;: &#34;No log output captured.&#34;}], &#34;tests/test_pipeline.py::test_nenhum_campo_nulo&#34;: [{&#34;extras&#34;: [], &#34;result&#34;: &#34;Failed&#34;, &#34;testId&#34;: &#34;tests/test_pipeline.py::test_nenhum_campo_nulo&#34;, &#34;duration&#34;: &#34;6 ms&#34;, &#34;resultsTableRow&#34;: [&#34;&lt;td class=\&#34;col-result\&#34;&gt;Failed&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-testId\&#34;&gt;tests/test_pipeline.py::test_nenhum_campo_nulo&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-duration\&#34;&gt;6 ms&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-links\&#34;&gt;&lt;/td&gt;&#34;], &#34;log&#34;: &#34;tests\\test_pipeline.py:17: in test_nenhum_campo_nulo\n    assert nulos.sum() == 0, f&amp;quot;Existem campos nulos:\\n{nulos[nulos &amp;gt; 0]}&amp;quot;\nE   AssertionError: Existem campos nulos:\nE     email    6\nE     idade    2\nE     dtype: int64\nE   assert 8 == 0\nE    +  where 8 = &amp;lt;bound method Series.sum of id       0\\nnome     0\\nemail    6\\nidade    2\\ndtype: int64&amp;gt;()\nE    +    where &amp;lt;bound method Series.sum of id       0\\nnome     0\\nemail    6\\nidade    2\\ndtype: int64&amp;gt; = id       0\\nnome     0\\nemail    6\\nidade    2\\ndtype: int64.sum\n&#34;}], &#34;tests/test_pipeline.py::test_email_regex_valido&#34;: [{&#34;extras&#34;: [], &#34;result&#34;: &#34;Failed&#34;, &#34;testId&#34;: &#34;tests/test_pipeline.py::test_email_regex_valido&#34;, &#34;duration&#34;: &#34;3 ms&#34;, &#34;resultsTableRow&#34;: [&#34;&lt;td class=\&#34;col-result\&#34;&gt;Failed&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-testId\&#34;&gt;tests/test_pipeline.py::test_email_regex_valido&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-duration\&#34;&gt;3 ms&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-links\&#34;&gt;&lt;/td&gt;&#34;], &#34;log&#34;: &#34;tests\\test_pipeline.py:23: in test_email_regex_valido\n    assert re.match(regex, email), f&amp;quot;E-mail inv\u00e1lido na linha {i + 2}: {email}&amp;quot;\nE   AssertionError: E-mail inv\u00e1lido na linha 2: ana@email.com\nE   assert None\nE    +  where None = &amp;lt;function match at 0x00000264DBCACD60&amp;gt;(&amp;#x27;[^@]+@[^@]+\\\\\\\\.[^@]+&amp;#x27;, &amp;#x27;ana@email.com&amp;#x27;)\nE    +    where &amp;lt;function match at 0x00000264DBCACD60&amp;gt; = re.match\n&#34;}], &#34;tests/test_pipeline.py::test_idade_maior_que_zero&#34;: [{&#34;extras&#34;: [], &#34;result&#34;: &#34;Failed&#34;, &#34;testId&#34;: &#34;tests/test_pipeline.py::test_idade_maior_que_zero&#34;, &#34;duration&#34;: &#34;25 ms&#34;, &#34;resultsTableRow&#34;: [&#34;&lt;td class=\&#34;col-result\&#34;&gt;Failed&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-testId\&#34;&gt;tests/test_pipeline.py::test_idade_maior_que_zero&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-duration\&#34;&gt;25 ms&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-links\&#34;&gt;&lt;/td&gt;&#34;], &#34;log&#34;: &#34;tests\\test_pipeline.py:27: in test_idade_maior_que_zero\n    assert (df[&amp;#x27;idade&amp;#x27;].dropna() &amp;gt; 0).all(), &amp;quot;Existem idades menores ou iguais a zero.&amp;quot;\nE   AssertionError: Existem idades menores ou iguais a zero.\nE   assert False\nE    +  where False = &amp;lt;bound method Series.all of 0      True\\n1      True\\n2      True\\n4      True\\n5      True\\n6      True\\n7     False\\n8      True\\n9      True\\n10     True\\n11     True\\n12     True\\n13     True\\n14     True\\n15     True\\n16     True\\n17     True\\n18     True\\n19     True\\n20     True\\n21     True\\n22     True\\n23    False\\n24     True\\n25     True\\n26     True\\n27     True\\n28     True\\n30     True\\n31     True\\n32     True\\n33     True\\n34     True\\n35     True\\n36     True\\n37     True\\n38     True\\n39     True\\n40    False\\n41     True\\n42     True\\n43     True\\n44    False\\n45     True\\n46     True\\n47     True\\n48     True\\n49     True\\n50     True\\nName: idade, dtype: bool&amp;gt;()\nE    +    where &amp;lt;bound method Series.all of 0      True\\n1      True\\n2      True\\n4      True\\n5      True\\n6      True\\n7     False\\n8      True\\n9      True\\n10     True\\n11     True\\n12     True\\n13     True\\n14     True\\n15     True\\n16     True\\n17     True\\n18     True\\n19     True\\n20     True\\n21     True\\n22     True\\n23    False\\n24     True\\n25     True\\n26     True\\n27     True\\n28     True\\n30     True\\n31     True\\n32     True\\n33     True\\n34     True\\n35     True\\n36     True\\n37     True\\n38     True\\n39     True\\n40    False\\n41     True\\n42     True\\n43     True\\n44    False\\n45     True\\n46     True\\n47     True\\n48     True\\n49     True\\n50     True\\nName: idade, dtype: bool&amp;gt; = 0      25.0\\n1      30.0\\n2      28.0\\n4      22.0\\n5      27.0\\n6     150.0\\n7       0.0\\n8      35.0\\n9      40.0\\n10     38.0\\n11     31.0\\n12     29.0\\n13     33.0\\n14     26.0\\n15     19.0\\n16     23.0\\n17     41.0\\n18     45.0\\n19     24.0\\n20     37.0\\n21     33.0\\n22     90.0\\n23      0.0\\n24     27.0\\n25    134.0\\n26     29.0\\n27     31.0\\n28      2.0\\n30     23.0\\n31     20.0\\n32     21.0\\n33     26.0\\n34     29.0\\n35     22.0\\n36    200.0\\n37     18.0\\n38     17.0\\n39     34.0\\n40      0.0\\n41     40.0\\n42     27.0\\n43     19.0\\n44     -5.0\\n45     21.0\\n46     24.0\\n47     33.0\\n48    120.0\\n49    121.0\\n50     25.0\\nName: idade, dtype: float64 &amp;gt; 0.all\nE    +      where 0      25.0\\n1      30.0\\n2      28.0\\n4      22.0\\n5      27.0\\n6     150.0\\n7       0.0\\n8      35.0\\n9      40.0\\n10     38.0\\n11     31.0\\n12     29.0\\n13     33.0\\n14     26.0\\n15     19.0\\n16     23.0\\n17     41.0\\n18     45.0\\n19     24.0\\n20     37.0\\n21     33.0\\n22     90.0\\n23      0.0\\n24     27.0\\n25    134.0\\n26     29.0\\n27     31.0\\n28      2.0\\n30     23.0\\n31     20.0\\n32     21.0\\n33     26.0\\n34     29.0\\n35     22.0\\n36    200.0\\n37     18.0\\n38     17.0\\n39     34.0\\n40      0.0\\n41     40.0\\n42     27.0\\n43     19.0\\n44     -5.0\\n45     21.0\\n46     24.0\\n47     33.0\\n48    120.0\\n49    121.0\\n50     25.0\\nName: idade, dtype: float64 = &amp;lt;bound method Series.dropna of 0      25.0\\n1      30.0\\n2      28.0\\n3       NaN\\n4      22.0\\n5      27.0\\n6     150.0\\n7       0.0\\n8      35.0\\n9      40.0\\n10     38.0\\n11     31.0\\n12     29.0\\n13     33.0\\n14     26.0\\n15     19.0\\n16     23.0\\n17     41.0\\n18     45.0\\n19     24.0\\n20     37.0\\n21     33.0\\n22     90.0\\n23      0.0\\n24     27.0\\n25    134.0\\n26     29.0\\n27     31.0\\n28      2.0\\n29      NaN\\n30     23.0\\n31     20.0\\n32     21.0\\n33     26.0\\n34     29.0\\n35     22.0\\n36    200.0\\n37     18.0\\n38     17.0\\n39     34.0\\n40      0.0\\n41     40.0\\n42     27.0\\n43     19.0\\n44     -5.0\\n45     21.0\\n46     24.0\\n47     33.0\\n48    120.0\\n49    121.0\\n50     25.0\\nName: idade, dtype: float64&amp;gt;()\nE    +        where &amp;lt;bound method Series.dropna of 0      25.0\\n1      30.0\\n2      28.0\\n3       NaN\\n4      22.0\\n5      27.0\\n6     150.0\\n7       0.0\\n8      35.0\\n9      40.0\\n10     38.0\\n11     31.0\\n12     29.0\\n13     33.0\\n14     26.0\\n15     19.0\\n16     23.0\\n17     41.0\\n18     45.0\\n19     24.0\\n20     37.0\\n21     33.0\\n22     90.0\\n23      0.0\\n24     27.0\\n25    134.0\\n26     29.0\\n27     31.0\\n28      2.0\\n29      NaN\\n30     23.0\\n31     20.0\\n32     21.0\\n33     26.0\\n34     29.0\\n35     22.0\\n36    200.0\\n37     18.0\\n38     17.0\\n39     34.0\\n40      0.0\\n41     40.0\\n42     27.0\\n43     19.0\\n44     -5.0\\n45     21.0\\n46     24.0\\n47     33.0\\n48    120.0\\n49    121.0\\n50     25.0\\nName: idade, dtype: float64&amp;gt; = 0      25.0\\n1      30.0\\n2      28.0\\n3       NaN\\n4      22.0\\n5      27.0\\n6     150.0\\n7       0.0\\n8      35.0\\n9      40.0\\n10     38.0\\n11     31.0\\n12     29.0\\n13     33.0\\n14     26.0\\n15     19.0\\n16     23.0\\n17     41.0\\n18     45.0\\n19     24.0\\n20     37.0\\n21     33.0\\n22     90.0\\n23      0.0\\n24     27.0\\n25    134.0\\n26     29.0\\n27     31.0\\n28      2.0\\n29      NaN\\n30     23.0\\n31     20.0\\n32     21.0\\n33     26.0\\n34     29.0\\n35     22.0\\n36    200.0\\n37     18.0\\n38     17.0\\n39     34.0\\n40      0.0\\n41     40.0\\n42     27.0\\n43     19.0\\n44     -5.0\\n45     21.0\\n46     24.0\\n47     33.0\\n48    120.0\\n49    121.0\\n50     25.0\\nName: idade, dtype: float64.dropna\n&#34;}], &#34;tests/test_pipeline.py::test_idade_tipo_numerico&#34;: [{&#34;extras&#34;: [], &#34;result&#34;: &#34;Passed&#34;, &#34;testId&#34;: &#34;tests/test_pipeline.py::test_idade_tipo_numerico&#34;, &#34;duration&#34;: &#34;1 ms&#34;, &#34;resultsTableRow&#34;: [&#34;&lt;td class=\&#34;col-result\&#34;&gt;Passed&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-testId\&#34;&gt;tests/test_pipeline.py::test_idade_tipo_numerico&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-duration\&#34;&gt;1 ms&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-links\&#34;&gt;&lt;/td&gt;&#34;], &#34;log&#34;: &#34;No log output captured.&#34;}], &#34;tests/test_pipeline.py::test_id_unico&#34;: [{&#34;extras&#34;: [], &#34;result&#34;: &#34;Failed&#34;, &#34;testId&#34;: &#34;tests/test_pipeline.py::test_id_unico&#34;, &#34;duration&#34;: &#34;6 ms&#34;, &#34;resultsTableRow&#34;: [&#34;&lt;td class=\&#34;col-result\&#34;&gt;Failed&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-testId\&#34;&gt;tests/test_pipeline.py::test_id_unico&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-duration\&#34;&gt;6 ms&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-links\&#34;&gt;&lt;/td&gt;&#34;], &#34;log&#34;: &#34;tests\\test_pipeline.py:35: in test_id_unico\n    assert df[&amp;#x27;id&amp;#x27;].is_unique, &amp;quot;Existem IDs duplicados.&amp;quot;\nE   AssertionError: Existem IDs duplicados.\nE   assert False\nE    +  where False = 0      1\\n1      2\\n2      3\\n3      4\\n4      5\\n5      6\\n6      7\\n7      8\\n8      9\\n9      9\\n10    10\\n11    11\\n12    12\\n13    13\\n14    14\\n15    15\\n16    16\\n17    17\\n18    18\\n19    19\\n20    20\\n21    21\\n22    22\\n23    23\\n24    24\\n25    25\\n26    26\\n27    27\\n28    28\\n29    29\\n30    30\\n31    31\\n32    32\\n33    33\\n34    34\\n35    35\\n36    36\\n37    37\\n38    38\\n39    39\\n40    40\\n41    41\\n42    42\\n43    43\\n44    44\\n45    45\\n46    46\\n47    47\\n48    48\\n49    49\\n50    50\\nName: id, dtype: int64.is_unique\n&#34;}], &#34;tests/test_pipeline.py::test_qtd_linhas_esperada&#34;: [{&#34;extras&#34;: [], &#34;result&#34;: &#34;Failed&#34;, &#34;testId&#34;: &#34;tests/test_pipeline.py::test_qtd_linhas_esperada&#34;, &#34;duration&#34;: &#34;32 ms&#34;, &#34;resultsTableRow&#34;: [&#34;&lt;td class=\&#34;col-result\&#34;&gt;Failed&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-testId\&#34;&gt;tests/test_pipeline.py::test_qtd_linhas_esperada&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-duration\&#34;&gt;32 ms&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-links\&#34;&gt;&lt;/td&gt;&#34;], &#34;log&#34;: &#34;tests\\test_pipeline.py:39: in test_qtd_linhas_esperada\n    assert len(df) == 6, f&amp;quot;A quantidade de registros esperada era 6, mas foram encontrados {len(df)}.&amp;quot;\nE   AssertionError: A quantidade de registros esperada era 6, mas foram encontrados 51.\nE   assert 51 == 6\nE    +  where 51 = len(    id       nome                email  idade\\n0    1        Ana        ana@email.com   25.0\\n1    2      Bruno      bruno@email.com   30.0\\n2    3     Camila                  NaN   28.0\\n3    4      Diego      diego@email.com    NaN\\n4    5      12345    eduarda@email.com   22.0\\n5    6   Fernanda    fernandaemail.com   27.0\\n6    7       Jos\u00e9       jose@email.com  150.0\\n7    8      Lucas      lucas@email.com    0.0\\n8    9      Maria      maria@email.com   35.0\\n9    9       Jo\u00e3o       joao@email.com   40.0\\n10  10      Paula      paula@email.com   38.0\\n11  11     Rafael     rafael@email.com   31.0\\n12  12      L\u00edvia                  NaN   29.0\\n13  13    Marcelo        marcelo@email   33.0\\n14  14      Julia      julia@email.com   26.0\\n15  15       Luiz                  NaN   19.0\\n16  16      Elisa      elisa@email.com   23.0\\n17  17      99999   numerico@email.com   41.0\\n18  18     Carlos     carlos@email.com   45.0\\n19  19       Nina       nina@email.com   24.0\\n20  20        T\u00e9o        teo@email.com   37.0\\n21  21   Patr\u00edcia   patricia@email.com   33.0\\n22  22    Fabiana    fabiana@email.com   90.0\\n23  23      Breno      breno@email.com    0.0\\n24  24       Caio        caioemail.com   27.0\\n25  25     Sandra     sandra@email.com  134.0\\n26  26     Marina     marina@email.com   29.0\\n27  27      Pedro                  NaN   31.0\\n28  28  Valentina  valentina@email.com    2.0\\n29  29     Renato     renato@email.com    NaN\\n30  30     Amanda         amanda@email   23.0\\n31  31       Luan       luan@email.com   20.0\\n32  32    Roberta    roberta@email.com   21.0\\n33  33    Leandro    leandro@email.com   26.0\\n34  34    Gustavo    gustavo@email.com   29.0\\n35  35      Carla                  NaN   22.0\\n36  36      Tiago      tiago@email.com  200.0\\n37  37    Isabela    isabela@email.com   18.0\\n38  38     S\u00e9rgio     sergio@email.com   17.0\\n39  39     Ot\u00e1vio     otavio@email.com   34.0\\n40  40     Marcio     marcio@email.com    0.0\\n41  41    Vanessa                  NaN   40.0\\n42  42    Beatriz    beatriz@email.com   27.0\\n43  43     Murilo     murilo@email.com   19.0\\n44  44     Danilo     danilo@email.com   -5.0\\n45  45       Paty       paty@email.com   21.0\\n46  46     Talita     talita@email.com   24.0\\n47  47      Andr\u00e9      andre@email.com   33.0\\n48  48      Clara      clara@email.com  120.0\\n49  49    Gabriel    gabriel@email.com  121.0\\n50  50   Henrique   henrique@email.com   25.0)\n&#34;}], &#34;tests/test_pipeline.py::test_idade_maxima_aceita&#34;: [{&#34;extras&#34;: [], &#34;result&#34;: &#34;Failed&#34;, &#34;testId&#34;: &#34;tests/test_pipeline.py::test_idade_maxima_aceita&#34;, &#34;duration&#34;: &#34;15 ms&#34;, &#34;resultsTableRow&#34;: [&#34;&lt;td class=\&#34;col-result\&#34;&gt;Failed&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-testId\&#34;&gt;tests/test_pipeline.py::test_idade_maxima_aceita&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-duration\&#34;&gt;15 ms&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-links\&#34;&gt;&lt;/td&gt;&#34;], &#34;log&#34;: &#34;tests\\test_pipeline.py:43: in test_idade_maxima_aceita\n    assert df[&amp;#x27;idade&amp;#x27;].dropna().max() &amp;lt;= 120, &amp;quot;Existe idade acima de 120 anos.&amp;quot;\nE   AssertionError: Existe idade acima de 120 anos.\nE   assert 200.0 &amp;lt;= 120\nE    +  where 200.0 = &amp;lt;bound method Series.max of 0      25.0\\n1      30.0\\n2      28.0\\n4      22.0\\n5      27.0\\n6     150.0\\n7       0.0\\n8      35.0\\n9      40.0\\n10     38.0\\n11     31.0\\n12     29.0\\n13     33.0\\n14     26.0\\n15     19.0\\n16     23.0\\n17     41.0\\n18     45.0\\n19     24.0\\n20     37.0\\n21     33.0\\n22     90.0\\n23      0.0\\n24     27.0\\n25    134.0\\n26     29.0\\n27     31.0\\n28      2.0\\n30     23.0\\n31     20.0\\n32     21.0\\n33     26.0\\n34     29.0\\n35     22.0\\n36    200.0\\n37     18.0\\n38     17.0\\n39     34.0\\n40      0.0\\n41     40.0\\n42     27.0\\n43     19.0\\n44     -5.0\\n45     21.0\\n46     24.0\\n47     33.0\\n48    120.0\\n49    121.0\\n50     25.0\\nName: idade, dtype: float64&amp;gt;()\nE    +    where &amp;lt;bound method Series.max of 0      25.0\\n1      30.0\\n2      28.0\\n4      22.0\\n5      27.0\\n6     150.0\\n7       0.0\\n8      35.0\\n9      40.0\\n10     38.0\\n11     31.0\\n12     29.0\\n13     33.0\\n14     26.0\\n15     19.0\\n16     23.0\\n17     41.0\\n18     45.0\\n19     24.0\\n20     37.0\\n21     33.0\\n22     90.0\\n23      0.0\\n24     27.0\\n25    134.0\\n26     29.0\\n27     31.0\\n28      2.0\\n30     23.0\\n31     20.0\\n32     21.0\\n33     26.0\\n34     29.0\\n35     22.0\\n36    200.0\\n37     18.0\\n38     17.0\\n39     34.0\\n40      0.0\\n41     40.0\\n42     27.0\\n43     19.0\\n44     -5.0\\n45     21.0\\n46     24.0\\n47     33.0\\n48    120.0\\n49    121.0\\n50     25.0\\nName: idade, dtype: float64&amp;gt; = 0      25.0\\n1      30.0\\n2      28.0\\n4      22.0\\n5      27.0\\n6     150.0\\n7       0.0\\n8      35.0\\n9      40.0\\n10     38.0\\n11     31.0\\n12     29.0\\n13     33.0\\n14     26.0\\n15     19.0\\n16     23.0\\n17     41.0\\n18     45.0\\n19     24.0\\n20     37.0\\n21     33.0\\n22     90.0\\n23      0.0\\n24     27.0\\n25    134.0\\n26     29.0\\n27     31.0\\n28      2.0\\n30     23.0\\n31     20.0\\n32     21.0\\n33     26.0\\n34     29.0\\n35     22.0\\n36    200.0\\n37     18.0\\n38     17.0\\n39     34.0\\n40      0.0\\n41     40.0\\n42     27.0\\n43     19.0\\n44     -5.0\\n45     21.0\\n46     24.0\\n47     33.0\\n48    120.0\\n49    121.0\\n50     25.0\\nName: idade, dtype: float64.max\nE    +      where 0      25.0\\n1      30.0\\n2      28.0\\n4      22.0\\n5      27.0\\n6     150.0\\n7       0.0\\n8      35.0\\n9      40.0\\n10     38.0\\n11     31.0\\n12     29.0\\n13     33.0\\n14     26.0\\n15     19.0\\n16     23.0\\n17     41.0\\n18     45.0\\n19     24.0\\n20     37.0\\n21     33.0\\n22     90.0\\n23      0.0\\n24     27.0\\n25    134.0\\n26     29.0\\n27     31.0\\n28      2.0\\n30     23.0\\n31     20.0\\n32     21.0\\n33     26.0\\n34     29.0\\n35     22.0\\n36    200.0\\n37     18.0\\n38     17.0\\n39     34.0\\n40      0.0\\n41     40.0\\n42     27.0\\n43     19.0\\n44     -5.0\\n45     21.0\\n46     24.0\\n47     33.0\\n48    120.0\\n49    121.0\\n50     25.0\\nName: idade, dtype: float64 = &amp;lt;bound method Series.dropna of 0      25.0\\n1      30.0\\n2      28.0\\n3       NaN\\n4      22.0\\n5      27.0\\n6     150.0\\n7       0.0\\n8      35.0\\n9      40.0\\n10     38.0\\n11     31.0\\n12     29.0\\n13     33.0\\n14     26.0\\n15     19.0\\n16     23.0\\n17     41.0\\n18     45.0\\n19     24.0\\n20     37.0\\n21     33.0\\n22     90.0\\n23      0.0\\n24     27.0\\n25    134.0\\n26     29.0\\n27     31.0\\n28      2.0\\n29      NaN\\n30     23.0\\n31     20.0\\n32     21.0\\n33     26.0\\n34     29.0\\n35     22.0\\n36    200.0\\n37     18.0\\n38     17.0\\n39     34.0\\n40      0.0\\n41     40.0\\n42     27.0\\n43     19.0\\n44     -5.0\\n45     21.0\\n46     24.0\\n47     33.0\\n48    120.0\\n49    121.0\\n50     25.0\\nName: idade, dtype: float64&amp;gt;()\nE    +        where &amp;lt;bound method Series.dropna of 0      25.0\\n1      30.0\\n2      28.0\\n3       NaN\\n4      22.0\\n5      27.0\\n6     150.0\\n7       0.0\\n8      35.0\\n9      40.0\\n10     38.0\\n11     31.0\\n12     29.0\\n13     33.0\\n14     26.0\\n15     19.0\\n16     23.0\\n17     41.0\\n18     45.0\\n19     24.0\\n20     37.0\\n21     33.0\\n22     90.0\\n23      0.0\\n24     27.0\\n25    134.0\\n26     29.0\\n27     31.0\\n28      2.0\\n29      NaN\\n30     23.0\\n31     20.0\\n32     21.0\\n33     26.0\\n34     29.0\\n35     22.0\\n36    200.0\\n37     18.0\\n38     17.0\\n39     34.0\\n40      0.0\\n41     40.0\\n42     27.0\\n43     19.0\\n44     -5.0\\n45     21.0\\n46     24.0\\n47     33.0\\n48    120.0\\n49    121.0\\n50     25.0\\nName: idade, dtype: float64&amp;gt; = 0      25.0\\n1      30.0\\n2      28.0\\n3       NaN\\n4      22.0\\n5      27.0\\n6     150.0\\n7       0.0\\n8      35.0\\n9      40.0\\n10     38.0\\n11     31.0\\n12     29.0\\n13     33.0\\n14     26.0\\n15     19.0\\n16     23.0\\n17     41.0\\n18     45.0\\n19     24.0\\n20     37.0\\n21     33.0\\n22     90.0\\n23      0.0\\n24     27.0\\n25    134.0\\n26     29.0\\n27     31.0\\n28      2.0\\n29      NaN\\n30     23.0\\n31     20.0\\n32     21.0\\n33     26.0\\n34     29.0\\n35     22.0\\n36    200.0\\n37     18.0\\n38     17.0\\n39     34.0\\n40      0.0\\n41     40.0\\n42     27.0\\n43     19.0\\n44     -5.0\\n45     21.0\\n46     24.0\\n47     33.0\\n48    120.0\\n49    121.0\\n50     25.0\\nName: idade, dtype: float64.dropna\n&#34;}]}, &#34;renderCollapsed&#34;: [&#34;passed&#34;], &#34;initialSort&#34;: &#34;result&#34;, &#34;title&#34;: &#34;report.html&#34;}"></div>
+    <script>
+      (function(){function r(e,n,t){function o(i,f){if(!n[i]){if(!e[i]){var c="function"==typeof require&&require;if(!f&&c)return c(i,!0);if(u)return u(i,!0);var a=new Error("Cannot find module '"+i+"'");throw a.code="MODULE_NOT_FOUND",a}var p=n[i]={exports:{}};e[i][0].call(p.exports,function(r){var n=e[i][1][r];return o(n||r)},p,p.exports,r,e,n,t)}return n[i].exports}for(var u="function"==typeof require&&require,i=0;i<t.length;i++)o(t[i]);return o}return r})()({1:[function(require,module,exports){
+const { getCollapsedCategory, setCollapsedIds } = require('./storage.js')
+
+class DataManager {
+    setManager(data) {
+        const collapsedCategories = [...getCollapsedCategory(data.renderCollapsed)]
+        const collapsedIds = []
+        const tests = Object.values(data.tests).flat().map((test, index) => {
+            const collapsed = collapsedCategories.includes(test.result.toLowerCase())
+            const id = `test_${index}`
+            if (collapsed) {
+                collapsedIds.push(id)
+            }
+            return {
+                ...test,
+                id,
+                collapsed,
+            }
+        })
+        const dataBlob = { ...data, tests }
+        this.data = { ...dataBlob }
+        this.renderData = { ...dataBlob }
+        setCollapsedIds(collapsedIds)
+    }
+
+    get allData() {
+        return { ...this.data }
+    }
+
+    resetRender() {
+        this.renderData = { ...this.data }
+    }
+
+    setRender(data) {
+        this.renderData.tests = [...data]
+    }
+
+    toggleCollapsedItem(id) {
+        this.renderData.tests = this.renderData.tests.map((test) =>
+            test.id === id ? { ...test, collapsed: !test.collapsed } : test,
+        )
+    }
+
+    set allCollapsed(collapsed) {
+        this.renderData = { ...this.renderData, tests: [...this.renderData.tests.map((test) => (
+            { ...test, collapsed }
+        ))] }
+    }
+
+    get testSubset() {
+        return [...this.renderData.tests]
+    }
+
+    get environment() {
+        return this.renderData.environment
+    }
+
+    get initialSort() {
+        return this.data.initialSort
+    }
+}
+
+module.exports = {
+    manager: new DataManager(),
+}
+
+},{"./storage.js":8}],2:[function(require,module,exports){
+const mediaViewer = require('./mediaviewer.js')
+const templateEnvRow = document.getElementById('template_environment_row')
+const templateResult = document.getElementById('template_results-table__tbody')
+
+function htmlToElements(html) {
+    const temp = document.createElement('template')
+    temp.innerHTML = html
+    return temp.content.childNodes
+}
+
+const find = (selector, elem) => {
+    if (!elem) {
+        elem = document
+    }
+    return elem.querySelector(selector)
+}
+
+const findAll = (selector, elem) => {
+    if (!elem) {
+        elem = document
+    }
+    return [...elem.querySelectorAll(selector)]
+}
+
+const dom = {
+    getStaticRow: (key, value) => {
+        const envRow = templateEnvRow.content.cloneNode(true)
+        const isObj = typeof value === 'object' && value !== null
+        const values = isObj ? Object.keys(value).map((k) => `${k}: ${value[k]}`) : null
+
+        const valuesElement = htmlToElements(
+            values ? `<ul>${values.map((val) => `<li>${val}</li>`).join('')}<ul>` : `<div>${value}</div>`)[0]
+        const td = findAll('td', envRow)
+        td[0].textContent = key
+        td[1].appendChild(valuesElement)
+
+        return envRow
+    },
+    getResultTBody: ({ testId, id, log, extras, resultsTableRow, tableHtml, result, collapsed }) => {
+        const resultBody = templateResult.content.cloneNode(true)
+        resultBody.querySelector('tbody').classList.add(result.toLowerCase())
+        resultBody.querySelector('tbody').id = testId
+        resultBody.querySelector('.collapsible').dataset.id = id
+
+        resultsTableRow.forEach((html) => {
+            const t = document.createElement('template')
+            t.innerHTML = html
+            resultBody.querySelector('.collapsible').appendChild(t.content)
+        })
+
+        if (log) {
+            // Wrap lines starting with "E" with span.error to color those lines red
+            const wrappedLog = log.replace(/^E.*$/gm, (match) => `<span class="error">${match}</span>`)
+            resultBody.querySelector('.log').innerHTML = wrappedLog
+        } else {
+            resultBody.querySelector('.log').remove()
+        }
+
+        if (collapsed) {
+            resultBody.querySelector('.collapsible > td')?.classList.add('collapsed')
+            resultBody.querySelector('.extras-row').classList.add('hidden')
+        } else {
+            resultBody.querySelector('.collapsible > td')?.classList.remove('collapsed')
+        }
+
+        const media = []
+        extras?.forEach(({ name, format_type, content }) => {
+            if (['image', 'video'].includes(format_type)) {
+                media.push({ path: content, name, format_type })
+            }
+
+            if (format_type === 'html') {
+                resultBody.querySelector('.extraHTML').insertAdjacentHTML('beforeend', `<div>${content}</div>`)
+            }
+        })
+        mediaViewer.setup(resultBody, media)
+
+        // Add custom html from the pytest_html_results_table_html hook
+        tableHtml?.forEach((item) => {
+            resultBody.querySelector('td[class="extra"]').insertAdjacentHTML('beforeend', item)
+        })
+
+        return resultBody
+    },
+}
+
+module.exports = {
+    dom,
+    htmlToElements,
+    find,
+    findAll,
+}
+
+},{"./mediaviewer.js":6}],3:[function(require,module,exports){
+const { manager } = require('./datamanager.js')
+const { doSort } = require('./sort.js')
+const storageModule = require('./storage.js')
+
+const getFilteredSubSet = (filter) =>
+    manager.allData.tests.filter(({ result }) => filter.includes(result.toLowerCase()))
+
+const doInitFilter = () => {
+    const currentFilter = storageModule.getVisible()
+    const filteredSubset = getFilteredSubSet(currentFilter)
+    manager.setRender(filteredSubset)
+}
+
+const doFilter = (type, show) => {
+    if (show) {
+        storageModule.showCategory(type)
+    } else {
+        storageModule.hideCategory(type)
+    }
+
+    const currentFilter = storageModule.getVisible()
+    const filteredSubset = getFilteredSubSet(currentFilter)
+    manager.setRender(filteredSubset)
+
+    const sortColumn = storageModule.getSort()
+    doSort(sortColumn, true)
+}
+
+module.exports = {
+    doFilter,
+    doInitFilter,
+}
+
+},{"./datamanager.js":1,"./sort.js":7,"./storage.js":8}],4:[function(require,module,exports){
+const { redraw, bindEvents, renderStatic } = require('./main.js')
+const { doInitFilter } = require('./filter.js')
+const { doInitSort } = require('./sort.js')
+const { manager } = require('./datamanager.js')
+const data = JSON.parse(document.getElementById('data-container').dataset.jsonblob)
+
+function init() {
+    manager.setManager(data)
+    doInitFilter()
+    doInitSort()
+    renderStatic()
+    redraw()
+    bindEvents()
+}
+
+init()
+
+},{"./datamanager.js":1,"./filter.js":3,"./main.js":5,"./sort.js":7}],5:[function(require,module,exports){
+const { dom, find, findAll } = require('./dom.js')
+const { manager } = require('./datamanager.js')
+const { doSort } = require('./sort.js')
+const { doFilter } = require('./filter.js')
+const {
+    getVisible,
+    getCollapsedIds,
+    setCollapsedIds,
+    getSort,
+    getSortDirection,
+    possibleFilters,
+} = require('./storage.js')
+
+const removeChildren = (node) => {
+    while (node.firstChild) {
+        node.removeChild(node.firstChild)
+    }
+}
+
+const renderStatic = () => {
+    const renderEnvironmentTable = () => {
+        const environment = manager.environment
+        const rows = Object.keys(environment).map((key) => dom.getStaticRow(key, environment[key]))
+        const table = document.getElementById('environment')
+        removeChildren(table)
+        rows.forEach((row) => table.appendChild(row))
+    }
+    renderEnvironmentTable()
+}
+
+const addItemToggleListener = (elem) => {
+    elem.addEventListener('click', ({ target }) => {
+        const id = target.parentElement.dataset.id
+        manager.toggleCollapsedItem(id)
+
+        const collapsedIds = getCollapsedIds()
+        if (collapsedIds.includes(id)) {
+            const updated = collapsedIds.filter((item) => item !== id)
+            setCollapsedIds(updated)
+        } else {
+            collapsedIds.push(id)
+            setCollapsedIds(collapsedIds)
+        }
+        redraw()
+    })
+}
+
+const renderContent = (tests) => {
+    const sortAttr = getSort(manager.initialSort)
+    const sortAsc = JSON.parse(getSortDirection())
+    const rows = tests.map(dom.getResultTBody)
+    const table = document.getElementById('results-table')
+    const tableHeader = document.getElementById('results-table-head')
+
+    const newTable = document.createElement('table')
+    newTable.id = 'results-table'
+
+    // remove all sorting classes and set the relevant
+    findAll('.sortable', tableHeader).forEach((elem) => elem.classList.remove('asc', 'desc'))
+    tableHeader.querySelector(`.sortable[data-column-type="${sortAttr}"]`)?.classList.add(sortAsc ? 'desc' : 'asc')
+    newTable.appendChild(tableHeader)
+
+    if (!rows.length) {
+        const emptyTable = document.getElementById('template_results-table__body--empty').content.cloneNode(true)
+        newTable.appendChild(emptyTable)
+    } else {
+        rows.forEach((row) => {
+            if (!!row) {
+                findAll('.collapsible td:not(.col-links', row).forEach(addItemToggleListener)
+                find('.logexpander', row).addEventListener('click',
+                    (evt) => evt.target.parentNode.classList.toggle('expanded'),
+                )
+                newTable.appendChild(row)
+            }
+        })
+    }
+
+    table.replaceWith(newTable)
+}
+
+const renderDerived = () => {
+    const currentFilter = getVisible()
+    possibleFilters.forEach((result) => {
+        const input = document.querySelector(`input[data-test-result="${result}"]`)
+        input.checked = currentFilter.includes(result)
+    })
+}
+
+const bindEvents = () => {
+    const filterColumn = (evt) => {
+        const { target: element } = evt
+        const { testResult } = element.dataset
+
+        doFilter(testResult, element.checked)
+        const collapsedIds = getCollapsedIds()
+        const updated = manager.renderData.tests.map((test) => {
+            return {
+                ...test,
+                collapsed: collapsedIds.includes(test.id),
+            }
+        })
+        manager.setRender(updated)
+        redraw()
+    }
+
+    const header = document.getElementById('environment-header')
+    header.addEventListener('click', () => {
+        const table = document.getElementById('environment')
+        table.classList.toggle('hidden')
+        header.classList.toggle('collapsed')
+    })
+
+    findAll('input[name="filter_checkbox"]').forEach((elem) => {
+        elem.addEventListener('click', filterColumn)
+    })
+
+    findAll('.sortable').forEach((elem) => {
+        elem.addEventListener('click', (evt) => {
+            const { target: element } = evt
+            const { columnType } = element.dataset
+            doSort(columnType)
+            redraw()
+        })
+    })
+
+    document.getElementById('show_all_details').addEventListener('click', () => {
+        manager.allCollapsed = false
+        setCollapsedIds([])
+        redraw()
+    })
+    document.getElementById('hide_all_details').addEventListener('click', () => {
+        manager.allCollapsed = true
+        const allIds = manager.renderData.tests.map((test) => test.id)
+        setCollapsedIds(allIds)
+        redraw()
+    })
+}
+
+const redraw = () => {
+    const { testSubset } = manager
+
+    renderContent(testSubset)
+    renderDerived()
+}
+
+module.exports = {
+    redraw,
+    bindEvents,
+    renderStatic,
+}
+
+},{"./datamanager.js":1,"./dom.js":2,"./filter.js":3,"./sort.js":7,"./storage.js":8}],6:[function(require,module,exports){
+class MediaViewer {
+    constructor(assets) {
+        this.assets = assets
+        this.index = 0
+    }
+
+    nextActive() {
+        this.index = this.index === this.assets.length - 1 ? 0 : this.index + 1
+        return [this.activeFile, this.index]
+    }
+
+    prevActive() {
+        this.index = this.index === 0 ? this.assets.length - 1 : this.index -1
+        return [this.activeFile, this.index]
+    }
+
+    get currentIndex() {
+        return this.index
+    }
+
+    get activeFile() {
+        return this.assets[this.index]
+    }
+}
+
+
+const setup = (resultBody, assets) => {
+    if (!assets.length) {
+        resultBody.querySelector('.media').classList.add('hidden')
+        return
+    }
+
+    const mediaViewer = new MediaViewer(assets)
+    const container = resultBody.querySelector('.media-container')
+    const leftArrow = resultBody.querySelector('.media-container__nav--left')
+    const rightArrow = resultBody.querySelector('.media-container__nav--right')
+    const mediaName = resultBody.querySelector('.media__name')
+    const counter = resultBody.querySelector('.media__counter')
+    const imageEl = resultBody.querySelector('img')
+    const sourceEl = resultBody.querySelector('source')
+    const videoEl = resultBody.querySelector('video')
+
+    const setImg = (media, index) => {
+        if (media?.format_type === 'image') {
+            imageEl.src = media.path
+
+            imageEl.classList.remove('hidden')
+            videoEl.classList.add('hidden')
+        } else if (media?.format_type === 'video') {
+            sourceEl.src = media.path
+
+            videoEl.classList.remove('hidden')
+            imageEl.classList.add('hidden')
+        }
+
+        mediaName.innerText = media?.name
+        counter.innerText = `${index + 1} / ${assets.length}`
+    }
+    setImg(mediaViewer.activeFile, mediaViewer.currentIndex)
+
+    const moveLeft = () => {
+        const [media, index] = mediaViewer.prevActive()
+        setImg(media, index)
+    }
+    const doRight = () => {
+        const [media, index] = mediaViewer.nextActive()
+        setImg(media, index)
+    }
+    const openImg = () => {
+        window.open(mediaViewer.activeFile.path, '_blank')
+    }
+    if (assets.length === 1) {
+        container.classList.add('media-container--fullscreen')
+    } else {
+        leftArrow.addEventListener('click', moveLeft)
+        rightArrow.addEventListener('click', doRight)
+    }
+    imageEl.addEventListener('click', openImg)
+}
+
+module.exports = {
+    setup,
+}
+
+},{}],7:[function(require,module,exports){
+const { manager } = require('./datamanager.js')
+const storageModule = require('./storage.js')
+
+const genericSort = (list, key, ascending, customOrder) => {
+    let sorted
+    if (customOrder) {
+        sorted = list.sort((a, b) => {
+            const aValue = a.result.toLowerCase()
+            const bValue = b.result.toLowerCase()
+
+            const aIndex = customOrder.findIndex((item) => item.toLowerCase() === aValue)
+            const bIndex = customOrder.findIndex((item) => item.toLowerCase() === bValue)
+
+            // Compare the indices to determine the sort order
+            return aIndex - bIndex
+        })
+    } else {
+        sorted = list.sort((a, b) => a[key] === b[key] ? 0 : a[key] > b[key] ? 1 : -1)
+    }
+
+    if (ascending) {
+        sorted.reverse()
+    }
+    return sorted
+}
+
+const durationSort = (list, ascending) => {
+    const parseDuration = (duration) => {
+        if (duration.includes(':')) {
+            // If it's in the format "HH:mm:ss"
+            const [hours, minutes, seconds] = duration.split(':').map(Number)
+            return (hours * 3600 + minutes * 60 + seconds) * 1000
+        } else {
+            // If it's in the format "nnn ms"
+            return parseInt(duration)
+        }
+    }
+    const sorted = list.sort((a, b) => parseDuration(a['duration']) - parseDuration(b['duration']))
+    if (ascending) {
+        sorted.reverse()
+    }
+    return sorted
+}
+
+const doInitSort = () => {
+    const type = storageModule.getSort(manager.initialSort)
+    const ascending = storageModule.getSortDirection()
+    const list = manager.testSubset
+    const initialOrder = ['Error', 'Failed', 'Rerun', 'XFailed', 'XPassed', 'Skipped', 'Passed']
+
+    storageModule.setSort(type)
+    storageModule.setSortDirection(ascending)
+
+    if (type?.toLowerCase() === 'original') {
+        manager.setRender(list)
+    } else {
+        let sortedList
+        switch (type) {
+        case 'duration':
+            sortedList = durationSort(list, ascending)
+            break
+        case 'result':
+            sortedList = genericSort(list, type, ascending, initialOrder)
+            break
+        default:
+            sortedList = genericSort(list, type, ascending)
+            break
+        }
+        manager.setRender(sortedList)
+    }
+}
+
+const doSort = (type, skipDirection) => {
+    const newSortType = storageModule.getSort(manager.initialSort) !== type
+    const currentAsc = storageModule.getSortDirection()
+    let ascending
+    if (skipDirection) {
+        ascending = currentAsc
+    } else {
+        ascending = newSortType ? false : !currentAsc
+    }
+    storageModule.setSort(type)
+    storageModule.setSortDirection(ascending)
+
+    const list = manager.testSubset
+    const sortedList = type === 'duration' ? durationSort(list, ascending) : genericSort(list, type, ascending)
+    manager.setRender(sortedList)
+}
+
+module.exports = {
+    doInitSort,
+    doSort,
+}
+
+},{"./datamanager.js":1,"./storage.js":8}],8:[function(require,module,exports){
+const possibleFilters = [
+    'passed',
+    'skipped',
+    'failed',
+    'error',
+    'xfailed',
+    'xpassed',
+    'rerun',
+]
+
+const getVisible = () => {
+    const url = new URL(window.location.href)
+    const settings = new URLSearchParams(url.search).get('visible')
+    const lower = (item) => {
+        const lowerItem = item.toLowerCase()
+        if (possibleFilters.includes(lowerItem)) {
+            return lowerItem
+        }
+        return null
+    }
+    return settings === null ?
+        possibleFilters :
+        [...new Set(settings?.split(',').map(lower).filter((item) => item))]
+}
+
+const hideCategory = (categoryToHide) => {
+    const url = new URL(window.location.href)
+    const visibleParams = new URLSearchParams(url.search).get('visible')
+    const currentVisible = visibleParams ? visibleParams.split(',') : [...possibleFilters]
+    const settings = [...new Set(currentVisible)].filter((f) => f !== categoryToHide).join(',')
+
+    url.searchParams.set('visible', settings)
+    window.history.pushState({}, null, unescape(url.href))
+}
+
+const showCategory = (categoryToShow) => {
+    if (typeof window === 'undefined') {
+        return
+    }
+    const url = new URL(window.location.href)
+    const currentVisible = new URLSearchParams(url.search).get('visible')?.split(',').filter(Boolean) ||
+        [...possibleFilters]
+    const settings = [...new Set([categoryToShow, ...currentVisible])]
+    const noFilter = possibleFilters.length === settings.length || !settings.length
+
+    noFilter ? url.searchParams.delete('visible') : url.searchParams.set('visible', settings.join(','))
+    window.history.pushState({}, null, unescape(url.href))
+}
+
+const getSort = (initialSort) => {
+    const url = new URL(window.location.href)
+    let sort = new URLSearchParams(url.search).get('sort')
+    if (!sort) {
+        sort = initialSort || 'result'
+    }
+    return sort
+}
+
+const setSort = (type) => {
+    const url = new URL(window.location.href)
+    url.searchParams.set('sort', type)
+    window.history.pushState({}, null, unescape(url.href))
+}
+
+const getCollapsedCategory = (renderCollapsed) => {
+    let categories
+    if (typeof window !== 'undefined') {
+        const url = new URL(window.location.href)
+        const collapsedItems = new URLSearchParams(url.search).get('collapsed')
+        switch (true) {
+        case !renderCollapsed && collapsedItems === null:
+            categories = ['passed']
+            break
+        case collapsedItems?.length === 0 || /^["']{2}$/.test(collapsedItems):
+            categories = []
+            break
+        case /^all$/.test(collapsedItems) || collapsedItems === null && /^all$/.test(renderCollapsed):
+            categories = [...possibleFilters]
+            break
+        default:
+            categories = collapsedItems?.split(',').map((item) => item.toLowerCase()) || renderCollapsed
+            break
+        }
+    } else {
+        categories = []
+    }
+    return categories
+}
+
+const getSortDirection = () => JSON.parse(sessionStorage.getItem('sortAsc')) || false
+const setSortDirection = (ascending) => sessionStorage.setItem('sortAsc', ascending)
+
+const getCollapsedIds = () => JSON.parse(sessionStorage.getItem('collapsedIds')) || []
+const setCollapsedIds = (list) => sessionStorage.setItem('collapsedIds', JSON.stringify(list))
+
+module.exports = {
+    getVisible,
+    hideCategory,
+    showCategory,
+    getCollapsedIds,
+    setCollapsedIds,
+    getSort,
+    setSort,
+    getSortDirection,
+    setSortDirection,
+    getCollapsedCategory,
+    possibleFilters,
+}
+
+},{}]},{},[4]);
+    </script>
+  </footer>
+</html>
